@@ -1,0 +1,4 @@
+dimension,last_observed_2017,forecast_2036,range_lo,range_hi,boot_lo,boot_hi,backcast_mae_pp,scenario_trend_continues,scenario_cohort_replacement_only
+believing,43.7,33.3,28.2,38.2,28.2,37.9,4.9,30.5,36.1
+belonging,38.0,28.2,20.6,35.9,25.4,30.7,7.6,27.1,29.4
+practice,16.4,11.0,8.6,13.5,8.6,13.2,2.4,9.6,12.4
